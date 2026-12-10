@@ -6,7 +6,8 @@
 rsconnect/
 
 # Dati grezzi e intermedi (non redistribuiti)
-/data/
+/data/*
+!/data/curated/
 /baseline/
 /outputs/
 /output/

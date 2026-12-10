@@ -1,6 +1,6 @@
 # Licenza dei dati
 
-I dati elaborati nella cartella `app/data/` (griglia esagonale con indicatori, candidati, interfacce di viaggio, destinazioni, offerta esistente) integrano informazioni derivate da OpenStreetMap e sono quindi messi a disposizione con la **Open Database License (ODbL) 1.0**: https://opendatacommons.org/licenses/odbl/1-0/
+I dati elaborati nella cartella `app/data/` (griglia esagonale con indicatori, candidati, interfacce di viaggio, destinazioni, offerta esistente) e i dati costruiti dall'autrice nella cartella `data/curated/` integrano informazioni derivate da OpenStreetMap e sono quindi messi a disposizione con la **Open Database License (ODbL) 1.0**: https://opendatacommons.org/licenses/odbl/1-0/
 
 Attribuzioni richieste:
 - © OpenStreetMap contributors

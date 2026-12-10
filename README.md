@@ -61,7 +61,18 @@ shiny::runApp("app")
 
 ## Come rieseguire la pipeline
 
-La pipeline parte dai dati grezzi, che **non sono inclusi** nel repository per motivi di dimensione e di licenza. Le fonti sono tutte pubbliche e sono elencate qui sotto. Dopo averle scaricate nella cartella `data/raw/`, si esegue dalla radice del progetto:
+La pipeline usa due tipi di dati:
+
+1. **Dati pubblici**, scaricabili dalle fonti elencate più sotto. Non sono inclusi nel repository per motivi di dimensione e di licenza.
+2. **Dati costruiti dall'autrice**, inclusi nella cartella `data/curated/`:
+
+| File | Contenuto |
+|---|---|
+| `fermate_prestia_comande_coordinate_QC.csv` | Fermate delle navette aeroportuali Prestia e Comandè, georeferenziate e controllate su OpenStreetMap e sulle indicazioni degli operatori, con livello di qualità della coordinata |
+| `visit_correzioni_coordinate.csv` | Correzioni manuali delle coordinate di alcune destinazioni VISIT, verificate su OpenStreetMap |
+| `competitors_palermo_verifica_supply_4.csv` | Offerta esistente di deposito bagagli a Palermo, verificata sui siti ufficiali degli operatori (settembre 2026) |
+
+Dopo aver scaricato i dati pubblici nella cartella `data/raw/` e copiato lì anche i file di `data/curated/`, si esegue dalla radice del progetto:
 
 ```r
 source("pipeline/00_run_all.R")
@@ -89,7 +100,7 @@ Le opinioni espresse e le scelte metodologiche sono personali dell'autrice e non
 ## Licenza
 
 - **Codice**: MIT (vedi `LICENSE`).
-- **Dati elaborati in `app/data/`**: derivano in parte da OpenStreetMap e sono quindi rilasciati con Open Database License (ODbL) 1.0, con attribuzione alle fonti elencate sopra (vedi `DATA_LICENSE.md`).
+- **Dati elaborati in `app/data/` e dati costruiti in `data/curated/`**: derivano in parte da OpenStreetMap e sono quindi rilasciati con Open Database License (ODbL) 1.0, con attribuzione alle fonti elencate sopra (vedi `DATA_LICENSE.md`).
 
 ## Come citare
 

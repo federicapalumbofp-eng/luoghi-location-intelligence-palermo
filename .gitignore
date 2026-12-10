@@ -1,0 +1,17 @@
+# R / RStudio
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+rsconnect/
+
+# Dati grezzi e intermedi (non redistribuiti)
+/data/
+/baseline/
+/outputs/
+/output/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

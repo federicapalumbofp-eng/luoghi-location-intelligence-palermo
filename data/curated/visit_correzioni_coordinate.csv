@@ -1,0 +1,8 @@
+"id_visit","nome","lat_originale","lon_originale","lat_corretta","lon_corretta","spostamento_m","fonte_correzione","motivo","data_verifica"
+"VISIT_0039","Cattedrale",38.1173584,13.3655785,38.114316,13.356033,901,"OSM way/49750033 (Cattedrale Santa Vergine Maria Assunta)","Geocodifica da indirizzo errata","2026-11-09"
+"VISIT_0020","Chiesa di San Giuseppe dei Teatini",38.1124171,13.3533766,38.115256,13.361466,775,"OSM way/424559529 (Chiesa di San Giuseppe dei Teatini)","Geocodifica da indirizzo errata","2026-11-09"
+"VISIT_0005","Chiesa di Sant'Antonio di Padova",38.1082137,13.3565797,38.10973,13.364592,721,"OSM way/49772130 (Sant Antonio di Padova, detta Sant Antonino, piazza Sant Antonino)","Geocodifica da indirizzo errata","2026-11-09"
+"VISIT_0112","Parco Piersanti Mattarella (ex Giardino Inglese)",38.1387821,13.3465045,38.132535,13.35171,831,"OSM way/24713806 (Parco Piersanti Mattarella)","Geocodifica da indirizzo errata","2026-11-09"
+"VISIT_0118","Villa Falcone-Morvillo",38.1387821,13.3465045,38.131559,13.350888,890,"OSM way/194086653 (Villa Garibaldi, oggi Villa Falcone-Morvillo)","Stessa coordinata errata del Giardino Inglese","2026-11-09"
+"VISIT_0136","Teatro di Verdura",38.1476891,13.3436159,38.16071,13.333934,1677,"OSM way/1185732584 (Teatro di Verdura, Villa Castelnuovo)","Geocodifica da indirizzo errata","2026-11-09"
+"VISIT_0100","Museo di Paleontologia ""Gemmellaro""",38.111459,13.3721424,38.109031,13.359459,1142,"OSM way/162450143 (Museo di Geologia Gemmellaro, corso Tukory)","Indirizzo non aggiornato","2026-11-09"

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Se usi questo software, per favore citalo così."
+message: "Se usi questo software, citalo come indicato qui sotto."
 title: "Luoghi — Location Intelligence per nuovi servizi urbani (Palermo)"
 type: software
 authors:
@@ -8,7 +8,10 @@ authors:
 license: MIT
 repository-code: "https://github.com/federicapalumbofp-eng/luoghi-location-intelligence-palermo"
 url: "https://2v2tn7-federica-palumbo.shinyapps.io/palermo-location-intelligence-dss/"
+doi: 10.5281/zenodo.25059859
 date-released: 2026-12-10
+abstract: >-
+  Luoghi è un prototipo di Spatial Decision Support System sviluppato in R Shiny per supportare le decisioni di localizzazione di nuovi servizi urbani. Il caso applicativo è una rete di smart locker per il deposito temporaneo di bagagli a Palermo. Il modello integra esclusivamente dati aperti su una griglia esagonale di 300 metri (2.254 microaree) e descrive la domanda potenziale attraverso quattro dimensioni: ricettività (STAY), interfacce di viaggio (MOVE), destinazioni (VISIT) e accessibilità al trasporto pubblico (ACCESS). Uno screening individua 347 microaree candidate, ordinate con un'analisi multicriterio in quattro scenari decisionali; una procedura di selezione progressiva con distanza minima tra i nodi produce configurazioni di rete alternative, confrontate con l'offerta esistente.
 keywords:
   - location intelligence
   - spatial decision support system

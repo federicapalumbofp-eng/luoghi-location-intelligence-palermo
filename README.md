@@ -1,5 +1,7 @@
 # Luoghi — Location Intelligence per nuovi servizi urbani (Palermo)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25059859.svg)](https://doi.org/10.5281/zenodo.25059859)
+
 **Luoghi** è un prototipo di *Spatial Decision Support System* (SDSS) in R Shiny che aiuta a decidere **dove localizzare un nuovo servizio urbano**. Il caso applicativo è una rete di smart locker per il deposito temporaneo di bagagli e oggetti personali a Palermo, un servizio pensato per turisti, city user e persone in transito.
 
 ▶ **Demo online:** https://2v2tn7-federica-palumbo.shinyapps.io/palermo-location-intelligence-dss/
@@ -104,7 +106,7 @@ Le opinioni espresse e le scelte metodologiche sono personali dell'autrice e non
 
 ## Come citare
 
-Palumbo, F. (2026). *Luoghi — Location Intelligence per nuovi servizi urbani (Palermo)* [Software]. https://github.com/federicapalumbofp-eng/luoghi-location-intelligence-palermo
+Palumbo, F. (2026). *Luoghi — Location Intelligence per nuovi servizi urbani (Palermo)*, v1.0 [Software]. Zenodo. https://doi.org/10.5281/zenodo.25059859
 
 ## Autrice
 
